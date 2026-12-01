@@ -1,8 +1,10 @@
 ---
 layout: project
 title: Fluid Mechanical Dissection
-description: We are dissecting a keg fan
+description: FMD Main Project
 technologies:
 image: /assets/images/Keg_Fan.jpg
 toc: False
 ---
+
+We are dissecting a keg fan.
