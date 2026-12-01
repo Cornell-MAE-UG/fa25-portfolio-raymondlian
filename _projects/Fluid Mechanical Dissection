@@ -1,8 +1,8 @@
 ---
 layout: project
 title: Fluid Mechanical Dissection
-description:
+description: We are dissecting a keg fan
 technologies:
-image: /assets/images/water.jpg
+image: /assets/images/Keg_Fan.jpg
 toc: False
 ---
