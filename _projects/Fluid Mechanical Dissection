@@ -7,4 +7,4 @@ image: /assets/images/Keg_Fan.jpg
 toc: False
 ---
 
-We are dissecting a keg fan.
+We dissected a keg style tower fan. I worked with Sarthak Bagchi, Wasif Atcha, Ahmed Arif, and Bilal Mahmood. I worked on the inlet and outlet of the fan and connected that to the performance, using concepts such as conservation of mass, conservation of energy, and Bernoulli's equation. I also drew the streamlines that describe the velocity and pressure of the fluid as it goes from the inlet to the impeller and outlet. Sarthak worked on the numerical calculations of the conservation of mass and energy equations. Wasif talked about the reynolds and mach number at various point of the path and how that relates inviscid flow. Ahmed talked about the engineering models and assumptions that can be used for this system. Bilal talked about homologous pump sizing and did calculations on what happens to the system if one parameter change. 
